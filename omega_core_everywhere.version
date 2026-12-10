@@ -6,8 +6,8 @@
 	"modVersion": {
 		"major":1,
 		"minor":3,
-		"patch":1
+		"patch":2
 	},
-	"starsectorVersion":"0.98.5a-RC4",
+	"starsectorVersion":"0.98.5a-RC10",
 	"directDownloadURL":"https://github.com/andrzejsokolowski/starsector-omega-core-everywhere/releases/latest/download/OmegaCoreEverywhere.zip"
 }
